@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The record a parent can open</title>
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,480;6..72,600&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+</head>
+<body>
+  <noscript>
+    <p class="noscript">The map needs JavaScript. The five chapters are still in the text below.</p>
+  </noscript>
+
+  <div class="layout">
+    <div class="map-wrap">
+      <div id="map" role="region" aria-label="Map of the six places"></div>
+      <p id="map-status">Loading the basemap…</p>
+      <p id="map-caption" class="map-caption">Study frame. Not a fill boundary.</p>
+
+      <details class="legend" open>
+        <summary>Legend</summary>
+        <p class="legend-lead">Kiwanis, North Drive, and Lions wear the diamond. Beaver, Pepper, and Council Point wear the dashed ring. A pin is not a parcel line.</p>
+        <ul>
+          <li class="legend-item" data-class="1">
+            <span class="swatch swatch-1" aria-hidden="true"></span>
+            <span><strong>A named public record of fill or dumping.</strong> A public record says this ground was filled or used as a dump.</span>
+          </li>
+          <li class="legend-item" data-class="2">
+            <span class="swatch swatch-2" aria-hidden="true"></span>
+            <span><strong>A place that invites children.</strong> This place is set up for play.</span>
+          </li>
+          <li class="legend-item" data-class="3">
+            <span class="swatch swatch-3" aria-hidden="true"></span>
+            <span><strong>A test exists and does not answer play.</strong> A test is on file. It does not say whether a child should play here.</span>
+          </li>
+          <li class="legend-item" data-class="4">
+            <span class="swatch swatch-4" aria-hidden="true"></span>
+            <span><strong>No test a parent can open.</strong> In the collections opened here, no public test was found. That is not the same as safe, and it is not the same as contaminated.</span>
+          </li>
+        </ul>
+      </details>
+
+      <nav class="rail" aria-label="Chapters">
+        <button type="button" data-goto="1" class="is-current">1 <span>Boundary</span></button>
+        <button type="button" data-goto="2">2 <span>Places</span></button>
+        <button type="button" data-goto="3">3 <span>Open</span></button>
+        <button type="button" data-goto="4">4 <span>Cannot say</span></button>
+        <button type="button" data-goto="5">5 <span>Where else</span></button>
+      </nav>
+    </div>
+
+    <article id="scroller">
+      <header class="story-head">
+        <p id="chapter-now">1 · Boundary and legend</p>
+      </header>
+
+      <section
+        class="step"
+        data-chapter="1"
+        data-view="frame"
+        data-caption="Kiwanis, North Drive, and Lions: a test is on file. Beaver, Pepper, and Council Point: no public test was found."
+      >
+        <p class="kicker">URP 535 · Track 1</p>
+        <h1>The record a parent can open</h1>
+        <p class="dek">Fill neighborhoods and the parks beside them, along the Ecorse River and Ecorse Creek in Wyandotte, Lincoln Park, and Ecorse.</p>
+        <p class="disclosure">Stack design consulted with AI. The student owns the story.</p>
+
+        <h2>1 · Boundary and legend</h2>
+        <blockquote>
+          <p>My interest in this topic began after watching Charles Leith’s video about fill under Downriver neighborhoods. What stayed with me was children playing in parks that may sit on that fill, and families who were not shown the public record. This map is for a parent deciding whether a child can play there. It shows which record that parent can open, and what that record fails to say. I am not writing about my own life, my own health, or a disease in the water.</p>
+        </blockquote>
+        <p>The places on this map are Kiwanis (Wyandotte), Beaver (Wyandotte), Lions (Lincoln Park), Pepper (Ecorse), Council Point (Lincoln Park), and North Drive (Wyandotte). The dashed line is the locked study frame. It is the area this project agreed to map. It is not a boundary of fill.</p>
+        <p>The map does not draw lead, disease, or “safe to play.” A place that was not checked stays off the map.</p>
+        <p>Four classes sit in the legend. Kiwanis, North Drive, and Lions wear the diamond: a test is on file, and it does not say whether a child should play. Beaver, Pepper, and Council Point wear the dashed ring: in the collections opened here, no public test was found. No pin wears the fill-or-dump square, and no pin wears the invites-children circle.</p>
+      </section>
+
+      <section
+        class="step"
+        data-chapter="2"
+        data-view="place"
+        data-place="kiwanis"
+        data-legend="3"
+        data-caption="Kiwanis. A test is on file. It does not say whether a child should play here."
+      >
+        <p class="kicker">2 · The places</p>
+        <h2>Kiwanis</h2>
+        <p>Wyandotte. The pin sits on the park at the end of North Drive. It is not a parcel line. This is the same Superfund site as North Drive.</p>
+        <p>The EPA Superfund record was found. It documents sampling at this park and a deletion from the National Priorities List dated July 1, 2005. Delisting is not permission to play. No Part 201 row is titled Kiwanis Park in Wyandotte. The row for this ground is titled Lower Ecorse Creek at North Drive Area and is written on the North Drive pin. No Wyandotte brownfield project is named Kiwanis Park.</p>
+        <p class="claim claim-3">A test is on file. It does not say whether a child should play here.</p>
+      </section>
+
+      <section
+        class="step"
+        data-chapter="2"
+        data-view="place"
+        data-place="beaver"
+        data-legend="4"
+        data-caption="Beaver. In the collections opened here, no public test was found."
+      >
+        <p class="kicker">2 · The places</p>
+        <h2>Beaver</h2>
+        <p>Wyandotte. The pin sits on the park at Goddard and River Road. It is not a parcel line.</p>
+        <p>No Superfund profile, Part 201 row, or brownfield project was found under the name Beaver Park. A Part 201 row and a brownfield row use the name Goddard and River Road. They are not labeled Beaver Park, so they are not this pin’s test.</p>
+        <p class="claim claim-4">In the collections opened here, no public test was found. That is not the same as safe, and it is not the same as contaminated.</p>
+      </section>
+
+      <section
+        class="step"
+        data-chapter="2"
+        data-view="place"
+        data-place="lions"
+        data-legend="3"
+        data-caption="Lions. A test is on file. It does not say whether a child should play here."
+      >
+        <p class="kicker">2 · The places</p>
+        <h2>Lions</h2>
+        <p>Lincoln Park. The pin sits on the park at LeBlanc and River Drive. It is not a parcel line.</p>
+        <p>No Superfund profile is titled Lions Park. A Part 201 row named Proposed Lions Park is on file. The contaminant field on that row is blank. A blank field is not a result. No brownfield project is named Lions Park or Proposed Lions Park.</p>
+        <p class="claim claim-3">A test is on file. It does not say whether a child should play here.</p>
+      </section>
+
+      <section
+        class="step"
+        data-chapter="2"
+        data-view="place"
+        data-place="pepper"
+        data-legend="4"
+        data-caption="Pepper. In the collections opened here, no public test was found."
+      >
+        <p class="kicker">2 · The places</p>
+        <h2>Pepper</h2>
+        <p>Ecorse. The pin sits on the public park on Pepper Road. It is not a parcel line.</p>
+        <p>No Superfund profile, Part 201 row, or brownfield project was found under the name Pepper Park or Pepper Road Park. A Part 201 row on Pepper Road is not titled as a park, so it is not this pin’s test.</p>
+        <p class="claim claim-4">In the collections opened here, no public test was found. That is not the same as safe, and it is not the same as contaminated.</p>
+      </section>
+
+      <section
+        class="step"
+        data-chapter="2"
+        data-view="place"
+        data-place="council"
+        data-legend="4"
+        data-caption="Council Point. In the collections opened here, no public test was found."
+      >
+        <p class="kicker">2 · The places</p>
+        <h2>Council Point</h2>
+        <p>Lincoln Park. The pin sits on the park along River Drive. It is not a parcel line.</p>
+        <p>No Superfund profile, Part 201 row, or brownfield project was found for Council Point Park. The video cites a 1954 Wayne County slag note for this park. That note is the video’s document. It is not one of the three collections, and it is not a test a parent can open by park name.</p>
+        <p class="claim claim-4">In the collections opened here, no public test was found. That is not the same as safe, and it is not the same as contaminated.</p>
+      </section>
+
+      <section
+        class="step"
+        data-chapter="2"
+        data-view="place"
+        data-place="north-drive"
+        data-legend="3"
+        data-caption="North Drive. A test is on file. It does not say whether a child should play here."
+      >
+        <p class="kicker">2 · The places</p>
+        <h2>North Drive</h2>
+        <p>Wyandotte. This pin marks the neighborhood the same Superfund record covers. It is not a lot line. The Part 201 point for this site sits on the Kiwanis lot.</p>
+        <p>The EPA Superfund record was found. The deletions file dates the National Priorities List deletion July 1, 2005. Delisting is not permission to play. The Part 201 row is named Lower Ecorse Creek, North Drive Area. No brownfield project was found under North Drive or Lower Ecorse Creek.</p>
+        <p class="claim claim-3">A test is on file. It does not say whether a child should play here.</p>
+      </section>
+
+      <section
+        class="step"
+        data-chapter="3"
+        data-view="frame"
+        data-caption="Kiwanis, North Drive, and Lions: a test is on file. Beaver, Pepper, and Council Point: no public test was found."
+      >
+        <p class="kicker">3 · What a parent can open</p>
+        <h2>The same places, held against three collections</h2>
+        <p>A parent, before a child uses a park, could open three collections. They are the ones the video and the proposal already name.</p>
+        <ol class="collections">
+          <li>
+            <strong>EPA Superfund records</strong> for the Lower Ecorse Creek / North Drive site, tied in the video to BASF and Michigan Consolidated Gas (later DTE). The record was opened. It includes a deletion from the National Priorities List dated July 1, 2005. Delisting is not permission to play.
+          </li>
+          <li>
+            <strong>EGLE Part 201 records</strong>, the state contamination inventory the video says it was reading, site by site.
+          </li>
+          <li>
+            <strong>Brownfield filings at EGLE</strong>, the brownfield information the proposal already said it would use. These are the files that show up when someone proposes building.
+          </li>
+        </ol>
+        <p>When a test exists, the sentence is: “A test is in this collection. It does not say whether a child should play here.”</p>
+        <p>When no test was found, the sentence is: “In these collections, no public test was found for this park. That does not mean it is safe, and it does not mean it is contaminated.”</p>
+        <p>Missing means one of those two sentences.</p>
+        <p>Kiwanis, North Drive, and Lions take the sentence for a test on file. Beaver, Pepper, and Council Point take the sentence for no public test. Neither sentence says a child should play, and neither sentence says a child should stay away.</p>
+      </section>
+
+      <section
+        class="step"
+        data-chapter="4"
+        data-view="class"
+        data-class="4"
+        data-legend="4"
+        data-caption="Beaver, Pepper, and Council Point. No public test was found. The ring is not a safety claim."
+      >
+        <p class="kicker">4 · Where a safety claim cannot be made</p>
+        <h2>The counter-map</h2>
+        <p>Beaver, Pepper, and Council Point wear the dashed ring.</p>
+        <p>The ring means the record cannot support “a child can play here.” It does not mean lead, and it does not mean illness.</p>
+        <p>The sentence on those three pins: “In the collections opened here, no public test was found. That is not the same as safe, and it is not the same as contaminated.”</p>
+        <p>Kiwanis, North Drive, and Lions keep the diamond. A test on file is not permission to play. The video’s suspicion is a lead, not a fifth color.</p>
+      </section>
+
+      <section
+        class="step"
+        data-chapter="5"
+        data-view="frame"
+        data-caption="No other place is recommended."
+      >
+        <p class="kicker">5 · Where else could a child play?</p>
+        <h2>The question, and nowhere to point</h2>
+        <p>Another place can come on this map only if the same three collections were opened for it, and only with the same two sentences.</p>
+        <p>Those collections were not opened for any other place. This chapter recommends nothing.</p>
+        <p>The map still shows only Kiwanis, Beaver, Lions, Pepper, Council Point, and North Drive.</p>
+        <p class="disclosure">Stack design consulted with AI. The student owns the story.</p>
+      </section>
+
+      <div class="scroller-end" aria-hidden="true"></div>
+    </article>
+  </div>
+
+  <script src="vendor/maplibre-gl.js"></script>
+  <script src="vendor/scrollama.min.js"></script>
+  <script src="story.js"></script>
+</body>
+</html>
